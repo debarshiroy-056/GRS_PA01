@@ -1,0 +1,7 @@
+Program,Workload,Run_ID,Real_Time(s),CPU_Usage(%),Mem_Usage(%)
+programA,cpu,1,6.7423,106.6,0.0
+programA,mem,1,2.2542,106.6,0.4
+programA,io,1,0.7326,0.0,0.0
+programB,cpu,1,4.4763,106.7,0.0
+programB,mem,1,2.262,100,0.4
+programB,io,1,0.7459,0.0,0.0
